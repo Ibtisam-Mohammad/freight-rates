@@ -1,5 +1,7 @@
 # Freight rate prediction
 
+[Download the 12,000 predictions](https://raw.githubusercontent.com/Ibtisam-Mohammad/freight-rates/main/validation_predictions.csv) · [View CSV](validation_predictions.csv) · [Automated tests](https://github.com/Ibtisam-Mohammad/freight-rates/actions/workflows/check.yml)
+
 How much should a load cost when one endpoint is a city the model has never seen? **1,447 of the 12,000 future loads** have that property. I made it a separate test before choosing the model.
 
 The final CPU model predicts dollars per mile and multiplies by mileage. Its mean absolute error (MAE) averaged **$136.55 per load** across three historical windows, down from $219.34 for a median-by-equipment baseline. The average in three trials with unfamiliar cities was **$108.74**. The future prices are hidden.

@@ -12,3 +12,4 @@ score.py
 scorer_results/
 results/
 .DS_Store
+!/validation_predictions.csv
