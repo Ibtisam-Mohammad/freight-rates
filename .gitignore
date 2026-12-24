@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+data/
+*.csv
+*.pdf
+*.png
+*.pkl
+*.joblib
+score.py
+scorer_results/
+results/
+.DS_Store
